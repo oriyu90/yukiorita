@@ -1,3 +1,5 @@
+# Tango pro Web版の正規オリジンは studio-rizi（プロジェクト第1号）。bundleは切り戻し用に残す
+/projects/tango-pro/web/* https://studio-rizi.pages.dev/projects/tango-pro/web/:splat 301
 /projects/vocello-jp/ja/* /projects/vocello-jp/:splat 301
 /projects/vocello-jp/assets/index-B3VX5bSz.css /projects/vocello-jp/ 301
 /projects/vocello-jp/assets/index-B9CO2Vgr.js /projects/vocello-jp/ 301
