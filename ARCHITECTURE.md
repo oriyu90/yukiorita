@@ -31,8 +31,8 @@ studio-rizi/
 
 ## URL
 
-- Studio Rizi本体: `https://studio-rizi.pages.dev/`
-- 案件: `https://studio-rizi.pages.dev/projects/<slug>/`
+- Studio Rizi本体: `https://yukiorita.pages.dev/`
+- 案件: `https://yukiorita.pages.dev/projects/<slug>/`
 - Kizi: `https://kizi.pages.dev/` のまま
 
 Studio Rizi本体の言語URLは、日本語をルート、英語を`/en/`、簡体中文を`/zh/`、ポルトガル語を`/pt/`とする。各言語のNEWSとPROFILEも同じ接頭辞を使用する。同一URLをJavaScriptだけで別言語に差し替える方式は、検索エンジンが言語別ページとして保持できないため使用しない。

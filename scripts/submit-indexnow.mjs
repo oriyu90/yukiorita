@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 
 const root = process.cwd();
-const origin = 'https://studio-rizi.pages.dev';
+const origin = 'https://yukiorita.pages.dev';
 const key = '3f7b54ab9d4f4a1eb8d097f24be0cf62';
 const keyLocation = `${origin}/${key}.txt`;
 const args = process.argv.slice(2);
@@ -18,7 +18,7 @@ function urlForHtml(relative) {
 
 async function allSitemapUrls() {
   const sitemap = await readFile(path.join(root, 'website/sitemap.xml'), 'utf8');
-  return [...sitemap.matchAll(/<loc>(https:\/\/studio-rizi\.pages\.dev[^<]*)<\/loc>/g)].map(match => match[1]);
+  return [...sitemap.matchAll(/<loc>(https:\/\/yukiorita\.pages\.dev[^<]*)<\/loc>/g)].map(match => match[1]);
 }
 
 async function changedUrls(before, after) {
@@ -46,7 +46,7 @@ if (!urlList.length) {
 const response = await fetch('https://api.indexnow.org/indexnow', {
   method: 'POST',
   headers: { 'content-type': 'application/json; charset=utf-8' },
-  body: JSON.stringify({ host: 'studio-rizi.pages.dev', key, keyLocation, urlList })
+  body: JSON.stringify({ host: 'yukiorita.pages.dev', key, keyLocation, urlList })
 });
 
 if (!response.ok) throw new Error(`IndexNow submission failed: ${response.status} ${await response.text()}`);

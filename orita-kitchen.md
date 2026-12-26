@@ -4,8 +4,8 @@
 プロジェクト名: 折田悠希の料理サイト / Yuki Orita’s Kitchen
 slug: `orita-kitchen`
 編集元: https://github.com/oriyu90/orita-kitchen （プライベート）
-公開URL: https://studio-rizi.pages.dev/projects/orita-kitchen/
-公開ファイル管理: https://github.com/oriyu90/studio-rizi
+公開URL: https://yukiorita.pages.dev/projects/orita-kitchen/
+公開ファイル管理: https://github.com/oriyu90/yukiorita
 専用スキル: [skills/orita-kitchen-site/SKILL.md](https://github.com/oriyu90/common-rules-document/blob/main/skills/orita-kitchen-site/SKILL.md)
 Author: Yuki_Orita
 
@@ -50,8 +50,8 @@ Author: Yuki_Orita
 - `src/style.css` と `src/assets/`: 表示と専用画像。
 - `dist/`: 生成物。直接編集しない。Git管理しない。
 - `README.md` / `LICENSE` / `AGENTS.md` / `orita-kitchen.md`: プロジェクト説明と保守方針。
-- `oriyu90/studio-rizi/website/projects/orita-kitchen/`: 公開用ファイルの一次情報。専用ソースから同期する。
-- `studio-rizi/projects/orita-kitchen/source.json`: 同期した編集元commit。
+- `oriyu90/yukiorita/website/projects/orita-kitchen/`: 公開用ファイルの一次情報。専用ソースから同期する。
+- `yukiorita/projects/orita-kitchen/source.json`: 同期した編集元commit。
 
 Studio Riziに編集用本文JSONと生成器を重複させない。専用リポジトリには外部依存がなく、中央の依存関係・共通フォントをコピーしない。
 
@@ -59,12 +59,12 @@ Studio Riziに編集用本文JSONと生成器を重複させない。専用リ�
 
 1. 専用ソースで変更し、`npm test`。必要なページをPCとスマホ幅で確認。
 2. ソースの変更をcommitする。
-3. `npm run sync:studio -- /absolute/path/to/studio-rizi` でこの案件の生成物のみ同期する。
+3. `npm run sync:studio -- /absolute/path/to/yukiorita` でこの案件の生成物のみ同期する。
 4. Studio Rizi側で `npm test`。本文・配合・相互hreflang・canonical・サイトマップ・画像参照・他案件への影響を確認。
 5. 必要な変更をcommitし、依頼範囲で公開が承認されている場合にpushする。スキル自体は公開や追加機能の権限を付与しない。
 6. 公開されたURLを確認する。
 
-公開は既存Cloudflare Pages `studio-rizi` のmainのGit連携を使う。新しいPagesプロジェクト・独立ドメインを通常更新時に作らない。GitHub Pagesへ公開しない。ホスティング方針の詳細は `STUDIO-RIZI-PROJECT-HOSTING.md` を優先。
+公開は既存Cloudflare Pages `yukiorita` のmainのGit連携を使う。新しいPagesプロジェクト・独立ドメインを通常更新時に作らない。GitHub Pagesへ公開しない。ホスティング方針の詳細は `STUDIO-RIZI-PROJECT-HOSTING.md` を優先。
 
 ## 6. 多言語と検索向け設定
 

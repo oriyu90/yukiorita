@@ -1,75 +1,75 @@
 {
   "schemaVersion": 1,
-  "host": "https://studio-rizi.pages.dev",
+  "host": "https://yukiorita.pages.dev",
   "projects": [
     {
       "slug": "omlx-vglim",
       "name": "oMLX VGLIM",
       "repository": "https://github.com/oriyu90/omlx-vglim",
-      "url": "https://studio-rizi.pages.dev/projects/omlx-vglim/",
+      "url": "https://yukiorita.pages.dev/projects/omlx-vglim/",
       "hosted": true
     },
     {
       "slug": "awasero-music",
       "name": "Awasero-music",
       "repository": "https://github.com/oriyu90/awasero-music",
-      "url": "https://studio-rizi.pages.dev/projects/awasero-music/",
+      "url": "https://yukiorita.pages.dev/projects/awasero-music/",
       "hosted": true
     },
     {
       "slug": "easyroo",
       "name": "EasyRoo",
       "repository": "https://github.com/oriyu90/EasyRoo",
-      "url": "https://studio-rizi.pages.dev/projects/easyroo/",
+      "url": "https://yukiorita.pages.dev/projects/easyroo/",
       "hosted": true
     },
     {
       "slug": "editpro",
       "name": "Edit Pro",
       "repository": "https://github.com/oriyu90/Editpro",
-      "url": "https://studio-rizi.pages.dev/projects/editpro/",
+      "url": "https://yukiorita.pages.dev/projects/editpro/",
       "hosted": true
     },
     {
       "slug": "every-routes",
       "name": "Every routes",
       "repository": "https://github.com/oriyu90/every-routes",
-      "url": "https://studio-rizi.pages.dev/projects/every-routes/",
+      "url": "https://yukiorita.pages.dev/projects/every-routes/",
       "hosted": true
     },
     {
       "slug": "fcam-pro",
       "name": "Fcam pro",
       "repository": "https://github.com/oriyu90/fcam-pro",
-      "url": "https://studio-rizi.pages.dev/projects/fcam-pro/",
+      "url": "https://yukiorita.pages.dev/projects/fcam-pro/",
       "hosted": true
     },
     {
       "slug": "gkintvnc",
       "name": "GlintVNC",
       "repository": "https://github.com/oriyu90/gkintvnc",
-      "url": "https://studio-rizi.pages.dev/projects/gkintvnc/",
+      "url": "https://yukiorita.pages.dev/projects/gkintvnc/",
       "hosted": true
     },
     {
       "slug": "half-browser",
       "name": "Half-Browser",
       "repository": "https://github.com/oriyu90/half-browser",
-      "url": "https://studio-rizi.pages.dev/projects/half-browser/",
+      "url": "https://yukiorita.pages.dev/projects/half-browser/",
       "hosted": true
     },
     {
       "slug": "humi",
       "name": "Humi",
       "repository": "https://github.com/oriyu90/humi",
-      "url": "https://studio-rizi.pages.dev/projects/humi/",
+      "url": "https://yukiorita.pages.dev/projects/humi/",
       "hosted": true
     },
     {
       "slug": "image-shot",
       "name": "Image Shot",
       "repository": "https://github.com/oriyu90/image-shot",
-      "url": "https://studio-rizi.pages.dev/projects/image-shot/",
+      "url": "https://yukiorita.pages.dev/projects/image-shot/",
       "hosted": true
     },
     {
@@ -83,112 +83,112 @@
       "slug": "mcs-manager",
       "name": "MCS Manager",
       "repository": "https://github.com/oriyu90/MCS-Manager",
-      "url": "https://studio-rizi.pages.dev/projects/mcs-manager/",
+      "url": "https://yukiorita.pages.dev/projects/mcs-manager/",
       "hosted": true
     },
     {
       "slug": "md-viewer-pro",
       "name": "MD Viewer Pro",
       "repository": "https://github.com/oriyu90/MD-Viewer-Pro",
-      "url": "https://studio-rizi.pages.dev/projects/md-viewer-pro/",
+      "url": "https://yukiorita.pages.dev/projects/md-viewer-pro/",
       "hosted": true
     },
     {
       "slug": "media-master",
       "name": "Media Master",
       "repository": "https://github.com/oriyu90/media-master",
-      "url": "https://studio-rizi.pages.dev/projects/media-master/",
+      "url": "https://yukiorita.pages.dev/projects/media-master/",
       "hosted": true
     },
     {
       "slug": "mlx-bar",
       "name": "MLXBar",
       "repository": "https://github.com/oriyu90/mlx-bar",
-      "url": "https://studio-rizi.pages.dev/projects/mlx-bar/",
+      "url": "https://yukiorita.pages.dev/projects/mlx-bar/",
       "hosted": true
     },
     {
       "slug": "ocode-mlx-bar",
       "name": "OCode mlx-bar",
       "repository": "https://github.com/oriyu90/OCode-mlx-bar",
-      "url": "https://studio-rizi.pages.dev/projects/ocode-mlx-bar/",
+      "url": "https://yukiorita.pages.dev/projects/ocode-mlx-bar/",
       "hosted": true
     },
     {
       "slug": "pine-chat",
       "name": "Pine Chat",
       "repository": "https://github.com/oriyu90/PineChat",
-      "url": "https://studio-rizi.pages.dev/projects/pine-chat/",
+      "url": "https://yukiorita.pages.dev/projects/pine-chat/",
       "hosted": true
     },
     {
       "slug": "save-battery",
       "name": "Save battery",
       "repository": "https://github.com/oriyu90/save-battery",
-      "url": "https://studio-rizi.pages.dev/projects/save-battery/",
+      "url": "https://yukiorita.pages.dev/projects/save-battery/",
       "hosted": true
     },
     {
       "slug": "super-dictation-jp",
       "name": "super-dictation-jp",
       "repository": "https://github.com/oriyu90/super-dictation-jp",
-      "url": "https://studio-rizi.pages.dev/projects/super-dictation-jp/",
+      "url": "https://yukiorita.pages.dev/projects/super-dictation-jp/",
       "hosted": true
     },
     {
       "slug": "tango-pro",
       "name": "Tango pro",
       "repository": "https://github.com/oriyu90/Tango-pro",
-      "url": "https://studio-rizi.pages.dev/projects/tango-pro/",
+      "url": "https://yukiorita.pages.dev/projects/tango-pro/",
       "hosted": true
     },
     {
       "slug": "vocello-jp",
       "name": "Vocello JP",
       "repository": "https://github.com/oriyu90/vocello-jp",
-      "url": "https://studio-rizi.pages.dev/projects/vocello-jp/",
+      "url": "https://yukiorita.pages.dev/projects/vocello-jp/",
       "hosted": true
     },
     {
       "slug": "volume-routine",
       "name": "Volume Routine",
       "repository": "https://github.com/oriyu90/volume-routine",
-      "url": "https://studio-rizi.pages.dev/projects/volume-routine/",
+      "url": "https://yukiorita.pages.dev/projects/volume-routine/",
       "hosted": true
     },
     {
       "slug": "wakaru",
       "name": "WAKARU",
       "repository": "https://github.com/oriyu90/WAKARU",
-      "url": "https://studio-rizi.pages.dev/projects/wakaru/",
+      "url": "https://yukiorita.pages.dev/projects/wakaru/",
       "hosted": true
     },
     {
       "slug": "win-plus",
       "name": "win-plus",
       "repository": "https://github.com/oriyu90/win-plus",
-      "url": "https://studio-rizi.pages.dev/projects/win-plus/",
+      "url": "https://yukiorita.pages.dev/projects/win-plus/",
       "hosted": true
     },
     {
       "slug": "ymm4m",
       "name": "YMM4M",
       "repository": "https://github.com/oriyu90/YMM4M",
-      "url": "https://studio-rizi.pages.dev/projects/ymm4m/",
+      "url": "https://yukiorita.pages.dev/projects/ymm4m/",
       "hosted": true
     },
     {
       "slug": "a6k-transfer",
       "name": "α6k転送",
       "repository": "https://github.com/oriyu90/a6k-transfer",
-      "url": "https://studio-rizi.pages.dev/projects/a6k-transfer/",
+      "url": "https://yukiorita.pages.dev/projects/a6k-transfer/",
       "hosted": true
     },
     {
       "slug": "mterm",
       "name": "mterm",
       "repository": "https://github.com/oriyu90/mterm",
-      "url": "https://studio-rizi.pages.dev/projects/mterm/",
+      "url": "https://yukiorita.pages.dev/projects/mterm/",
       "hosted": true,
       "version": "1.4.0"
     },
@@ -196,49 +196,49 @@
       "slug": "nami-viewer",
       "name": "NamiVision",
       "repository": "https://github.com/oriyu90/Nami-viewer",
-      "url": "https://studio-rizi.pages.dev/projects/nami-viewer/",
+      "url": "https://yukiorita.pages.dev/projects/nami-viewer/",
       "hosted": true
     },
     {
       "slug": "3dfm",
       "name": "3DFM",
       "repository": "https://github.com/oriyu90/3DFM",
-      "url": "https://studio-rizi.pages.dev/projects/3dfm/",
+      "url": "https://yukiorita.pages.dev/projects/3dfm/",
       "hosted": true
     },
     {
       "slug": "inmu-translator",
       "name": "淫夢変換",
       "repository": "https://github.com/oriyu90/inmu-translator",
-      "url": "https://studio-rizi.pages.dev/projects/inmu-translator/",
+      "url": "https://yukiorita.pages.dev/projects/inmu-translator/",
       "hosted": true
     },
     {
       "slug": "orita-kitchen",
       "name": "折田悠希の料理サイト",
       "repository": "https://github.com/oriyu90/orita-kitchen",
-      "url": "https://studio-rizi.pages.dev/projects/orita-kitchen/",
+      "url": "https://yukiorita.pages.dev/projects/orita-kitchen/",
       "hosted": true
     },
     {
       "slug": "everytmp",
       "name": "EveryTMP",
       "repository": "https://github.com/oriyu90/EveryTMP",
-      "url": "https://studio-rizi.pages.dev/projects/everytmp/",
+      "url": "https://yukiorita.pages.dev/projects/everytmp/",
       "hosted": true
     },
     {
       "slug": "s3dv-viewer",
       "name": "S3DV viewer",
       "repository": "https://github.com/oriyu90/s3dv-viewer",
-      "url": "https://studio-rizi.pages.dev/projects/s3dv-viewer/",
+      "url": "https://yukiorita.pages.dev/projects/s3dv-viewer/",
       "hosted": true
     },
     {
       "slug": "movie-bar",
       "name": "MovieBar",
       "repository": "https://github.com/oriyu90/movie-bar",
-      "url": "https://studio-rizi.pages.dev/projects/movie-bar/",
+      "url": "https://yukiorita.pages.dev/projects/movie-bar/",
       "hosted": true
     },
     {
@@ -252,7 +252,7 @@
       "slug": "waterfox-local",
       "name": "waterfox-local",
       "repository": "https://github.com/oriyu90/waterfox-local",
-      "url": "https://studio-rizi.pages.dev/projects/waterfox-local/",
+      "url": "https://yukiorita.pages.dev/projects/waterfox-local/",
       "hosted": true
     }
   ]

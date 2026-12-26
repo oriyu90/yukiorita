@@ -22,7 +22,7 @@ const oldOrigins = [
   'https://rizi-jp.pages.dev/',
 ];
 const textExtensions = new Set(['.html', '.css', '.js', '.json', '.svg', '.xml', '.txt']);
-const origin = 'https://studio-rizi.pages.dev';
+const origin = 'https://yukiorita.pages.dev';
 
 async function walk(directory) {
   const entries = await readdir(directory, { withFileTypes: true });

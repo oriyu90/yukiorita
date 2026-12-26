@@ -1,6 +1,6 @@
 import {mkdir, writeFile} from 'node:fs/promises';
 
-const base = 'https://studio-rizi.pages.dev/projects/omlx-vglim/';
+const base = 'https://yukiorita.pages.dev/projects/omlx-vglim/';
 const repo = 'https://github.com/oriyu90/omlx-vglim';
 const hf = 'https://huggingface.co/studio-rizi/Ling-3.2-Air-MLX-oQ3e';
 const locales = {
@@ -16,7 +16,7 @@ for (const l of Object.values(locales)) {
   const title = 'oMLX VGLIM | '+l.title;
   const alternates = Object.values(locales).map(a=>`<link rel="alternate" hreflang="${a.alt}" href="${base+a.dir}">`).join('\n');
   const links = Object.values(locales).map(a=>`<a href="${base+a.dir}" lang="${a.lang}" hreflang="${a.alt}"${l === a ? ' aria-current="page"' : ''}>${a.label}</a>`).join(' ');
-  const jsonLd = JSON.stringify({'@context':'https://schema.org','@type':'SoftwareApplication',name:'oMLX VGLIM',applicationCategory:'DeveloperApplication',operatingSystem:'macOS 27+',inLanguage:l.lang,url,description:l.description,downloadUrl:repo+'/releases/latest',softwareRequirements:'Apple Silicon',author:{'@type':'Organization',name:'Studio Rizi',url:'https://studio-rizi.pages.dev/'}});
+  const jsonLd = JSON.stringify({'@context':'https://schema.org','@type':'SoftwareApplication',name:'oMLX VGLIM',applicationCategory:'DeveloperApplication',operatingSystem:'macOS 27+',inLanguage:l.lang,url,description:l.description,downloadUrl:repo+'/releases/latest',softwareRequirements:'Apple Silicon',author:{'@type':'Organization',name:'Studio Rizi',url:'https://yukiorita.pages.dev/'}});
   const html = `<!doctype html>
 <html lang="${l.lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(l.description)}">
@@ -24,10 +24,10 @@ for (const l of Object.values(locales)) {
 <link rel="canonical" href="${url}">
 ${alternates}
 <link rel="alternate" hreflang="x-default" href="${base}">
-<meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(l.description)}"><meta property="og:url" content="${url}"><meta property="og:image" content="https://studio-rizi.pages.dev/assets/og-v2.png"><meta property="og:image:alt" content="Studio Rizi">
+<meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(l.description)}"><meta property="og:url" content="${url}"><meta property="og:image" content="https://yukiorita.pages.dev/assets/og-v2.png"><meta property="og:image:alt" content="Studio Rizi">
 <meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">${jsonLd}</script>
 <link rel="stylesheet" href="/projects/omlx-vglim/style.css"></head>
-<body><header><a href="https://studio-rizi.pages.dev/">Studio Rizi</a><nav aria-label="Language">${links}</nav></header>
+<body><header><a href="https://yukiorita.pages.dev/">Studio Rizi</a><nav aria-label="Language">${links}</nav></header>
 <main><div class="hero"><div class="intro"><p class="eyebrow">oMLX VGLIM / APPLE SILICON</p><h1>${esc(l.title)}</h1><p class="lead">${esc(l.description)}</p><div class="actions"><a class="primary" href="${repo}/releases/latest">${esc(l.download)}</a><a href="${hf}">${esc(l.model)}</a></div></div><div class="mark" aria-hidden="true">VG</div></div>
 <div class="sections"><section><h2>${esc(l.setup)}</h2><ol>${l.steps.map(step=>`<li>${esc(step)}</li>`).join('')}</ol><p>${esc(l.scope)}</p></section><section><h2>${esc(l.release)}</h2><p>${esc(l.detail)}</p><p>${esc(l.signing)}</p></section></div></main>
 <footer><p>Studio Rizi · Yuki_Orita · <a href="${repo}">GitHub</a> · <a href="https://github.com/jundot/omlx">Upstream oMLX</a></p></footer></body></html>

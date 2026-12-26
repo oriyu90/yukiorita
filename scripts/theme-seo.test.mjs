@@ -57,7 +57,7 @@ for (const locale of ['','en/','zh/','pt/']) {
       const html=await readFile(new URL(`${locale}${page}.html`,publicRoot),'utf8');
       const metas=new Map([...html.matchAll(/<meta (?:property|name)="([^"]+)" content="([^"]*)"/g)].map(([,key,value])=>[key,value]));
       for(const key of ['og:title','og:type','og:url','og:description','og:image','og:image:width','og:image:height','og:image:type','og:image:alt','og:locale','twitter:card','twitter:title','twitter:description','twitter:image','twitter:image:alt','twitter:site']) assert.ok(metas.get(key),key);
-      assert.equal(metas.get('og:image'),'https://studio-rizi.pages.dev/assets/og-v2.png');
+      assert.equal(metas.get('og:image'),'https://yukiorita.pages.dev/assets/og-v2.png');
       assert.equal(metas.get('twitter:image'),metas.get('og:image'));
       assert.equal(metas.get('twitter:image:alt'),metas.get('og:image:alt'));
       assert.equal(metas.get('twitter:title'),metas.get('og:title'));

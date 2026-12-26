@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
-const base='https://studio-rizi.pages.dev/projects/orita-kitchen/';
+const base='https://yukiorita.pages.dev/projects/orita-kitchen/';
 const locales=['ja','en','zh','pt'];
 const pageUrl=(locale,article)=>base+(locale==='ja'?'':`${locale}/`)+(article?'recipes/cold-udon/':'');
 

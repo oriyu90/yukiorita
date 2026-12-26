@@ -5,7 +5,7 @@ import vm from 'node:vm';
 
 const root = process.cwd();
 const publicRoot = path.join(root, 'website');
-const origin = 'https://studio-rizi.pages.dev';
+const origin = 'https://yukiorita.pages.dev';
 const today = new Intl.DateTimeFormat('en-CA', {
   timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit'
 }).format(new Date());

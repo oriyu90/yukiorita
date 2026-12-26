@@ -3,7 +3,7 @@ import {readFileSync} from 'node:fs';
 import test from 'node:test';
 
 const source = path => readFileSync(new URL('../website/'+path, import.meta.url),'utf8');
-const base = 'https://studio-rizi.pages.dev/projects/omlx-vglim/';
+const base = 'https://yukiorita.pages.dev/projects/omlx-vglim/';
 const locales = [['ja','ja',''],['en','en','en/'],['zh-CN','zh-Hans','zh/'],['pt','pt','pt/']];
 
 test('oMLX VGLIM has four crawlable localized pages, not client-side translations', () => {

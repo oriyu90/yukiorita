@@ -13,7 +13,7 @@
 ## 重要ルール
 
 - `https://kizi.pages.dev/` は独立運用を維持し、移管しない。
-- その他の紹介サイトの正規URLは `https://studio-rizi.pages.dev/projects/<slug>/` とする。
+- その他の紹介サイトの正規URLは `https://yukiorita.pages.dev/projects/<slug>/` とする。
 - 共通部品・フォント・画像・依存関係を案件ごとにコピーしない。
 - `projects/manifest.json` を案件URLと配置の一次情報とする。
 - Cloudflare Pagesが公開する `website/` だけに公開ファイルを置く。
