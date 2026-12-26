@@ -49,7 +49,8 @@ for (const project of manifest.projects) {
   if (!project.hosted) {
     const externalOk =
       (project.slug === 'kizi' && project.url === 'https://kizi.pages.dev/') ||
-      (project.slug === 'interval-timer' && project.url === 'https://time-d2r.pages.dev/');
+      (project.slug === 'interval-timer' && project.url === 'https://time-d2r.pages.dev/') ||
+      (project.slug === 'tango-pro' && project.url === 'https://studio-rizi.pages.dev/products/tango-pro/');
     if (!externalOk) failures.push(`${project.slug}: external projects must be known exceptions`);
     continue;
   }
