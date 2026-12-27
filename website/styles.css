@@ -336,3 +336,6 @@ html[lang="en"] .hero,html[lang="pt"] .hero{--hero-title-size:clamp(1.8rem,4.5vw
   .is-list .platforms{grid-column:2;grid-row:3;justify-self:start}
   .is-list .project-open{grid-column:3;grid-row:1 / 4}
 }
+
+/* Affiliation fact spans the full facts grid row. */
+.fact-affiliation{grid-column:1/-1}
