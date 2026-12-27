@@ -194,6 +194,18 @@ for (const redirected of [`${origin}/projects/tango-pro/`, `${origin}/projects/t
   if (sitemapUrls.includes(redirected)) failures.push(`sitemap.xml: redirected URL must not be listed: ${redirected}`);
 }
 
+// Identity terms must stay discoverable on the Japanese home/profile pages:
+// おりたゆうき / yukiorita / studio-rizi / 折田悠希.
+for (const file of ['index.html', 'profile.html']) {
+  const html = await readFile(path.join(publicRoot, file), 'utf8');
+  for (const term of ['おりたゆうき', 'yukiorita', 'studio-rizi', '折田悠希']) {
+    if (!html.includes(term)) failures.push(`${file}: identity term is missing: ${term}`);
+  }
+}
+for (const redirected of [`${origin}/projects/flash-thought/`, `${origin}/projects/inmu-translator/web/`]) {
+  if (sitemapUrls.includes(redirected)) failures.push(`sitemap.xml: redirect/noindex URL must not be listed: ${redirected}`);
+}
+
 const notFound = await readFile(path.join(publicRoot, '404.html'), 'utf8');
 if (!notFound.includes('name="robots" content="noindex,follow"')) failures.push('404.html must be noindex,follow');
 

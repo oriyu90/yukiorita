@@ -1,7 +1,7 @@
 {
-  "name": "Yuki Orita — Official",
-  "short_name": "Yuki Orita",
-  "description": "折田悠希（Yuki_Orita）の公式ポートフォリオ。開発したアプリ、記事、お知らせ、プロフィールを紹介します。",
+  "name": "yukiorita — 折田悠希",
+  "short_name": "yukiorita",
+  "description": "studio-riziの開発者・折田悠希（おりたゆうき / yukiorita）の公式ポートフォリオ。開発したアプリ、記事、お知らせ、プロフィールを紹介します。",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

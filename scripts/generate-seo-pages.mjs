@@ -28,80 +28,80 @@ const siteContent = context.window.SITE_CONTENT;
 const pageSeo = {
   home: {
     ja: {
-      title: 'Studio RIZI — 折田悠希（おりたゆうき）の公式ポートフォリオ',
-      description: 'Studio RIZIは、折田悠希（おりたゆうき / Yuki Orita）の公式ポートフォリオです。Awasero Music、EasyRoo、MLXBar、WAKARUなど、開発したアプリと活動を紹介します。',
-      ogTitle: 'Studio RIZI — 折田悠希の公式ポートフォリオ',
+      title: '折田悠希（おりたゆうき / yukiorita）の公式ポートフォリオ | studio-rizi',
+      description: 'yukiorita.pages.devは、studio-riziの開発者・折田悠希（おりたゆうき / Yuki Orita）の公式ポートフォリオです。Awasero Music、EasyRoo、MLXBar、WAKARUなど、開発したアプリと活動を紹介します。',
+      ogTitle: '折田悠希（おりたゆうき / yukiorita）の公式ポートフォリオ | studio-rizi',
       ogDescription: '世界をもっと、便利に、面白く。折田悠希（おりたゆうき）のアプリ、記事、活動を紹介します。'
     },
     en: {
-      title: 'Studio RIZI — Official Portfolio of Yuki Orita',
-      description: 'The official portfolio of Yuki Orita (Yuki_Orita / oriyu90), featuring Awasero Music, EasyRoo, MLXBar, WAKARU, and other open-source software projects.',
-      ogTitle: 'Studio RIZI — Official Portfolio of Yuki Orita',
+      title: 'Yuki Orita (yukiorita) — Official Portfolio | studio-rizi',
+      description: 'yukiorita.pages.dev is the official portfolio of Yuki Orita (yukiorita / Yuki_Orita / oriyu90), developer at studio-rizi, featuring Awasero Music, EasyRoo, MLXBar, WAKARU, and other software projects.',
+      ogTitle: 'Yuki Orita (yukiorita) — Official Portfolio | studio-rizi',
       ogDescription: 'Making the world more useful and interesting through apps, articles, and open-source projects.'
     },
     zh: {
-      title: 'Studio RIZI — 折田悠希（Yuki Orita）的官方作品集',
-      description: 'Studio RIZI 是折田悠希（Yuki Orita / Yuki_Orita / oriyu90）的官方作品集，介绍 Awasero Music、EasyRoo、MLXBar、WAKARU 等软件项目。',
-      ogTitle: 'Studio RIZI — 折田悠希的官方作品集',
+      title: '折田悠希（Yuki Orita / yukiorita）的官方作品集 | studio-rizi',
+      description: 'yukiorita.pages.dev 是 studio-rizi 开发者折田悠希（Yuki Orita / yukiorita / oriyu90）的官方作品集，介绍 Awasero Music、EasyRoo、MLXBar、WAKARU 等软件项目。',
+      ogTitle: '折田悠希（yukiorita）的官方作品集 | studio-rizi',
       ogDescription: '让世界更加便利、更加有趣。查看折田悠希开发的应用、文章与开源项目。'
     },
     pt: {
-      title: 'Studio RIZI — Portfólio oficial de Yuki Orita',
-      description: 'Portfólio oficial de Yuki Orita (Yuki_Orita / oriyu90), com Awasero Music, EasyRoo, MLXBar, WAKARU e outros projetos de software de código aberto.',
-      ogTitle: 'Studio RIZI — Portfólio oficial de Yuki Orita',
+      title: 'Yuki Orita (yukiorita) — Portfólio oficial | studio-rizi',
+      description: 'yukiorita.pages.dev é o portfólio oficial de Yuki Orita (yukiorita / Yuki_Orita / oriyu90), desenvolvedor do studio-rizi, com Awasero Music, EasyRoo, MLXBar, WAKARU e outros projetos de software.',
+      ogTitle: 'Yuki Orita (yukiorita) — Portfólio oficial | studio-rizi',
       ogDescription: 'Um mundo mais prático e interessante por meio de aplicativos, artigos e projetos de código aberto.'
     }
   },
   profile: {
     ja: {
-      title: '折田悠希（おりたゆうき）のプロフィール | Studio RIZI',
-      description: 'Studio RIZIを運営する折田悠希（おりたゆうき / Yuki Orita）の公式プロフィール。広島を拠点に、日常を便利で面白くするソフトウェアを開発しています。',
-      ogTitle: '折田悠希（おりたゆうき）のプロフィール | Studio RIZI',
+      title: '折田悠希（おりたゆうき / yukiorita）のプロフィール | studio-rizi',
+      description: 'studio-riziの開発者・折田悠希（おりたゆうき / Yuki Orita / yukiorita）の公式プロフィール。広島を拠点に、日常を便利で面白くするソフトウェアを開発しています。',
+      ogTitle: '折田悠希（おりたゆうき / yukiorita）のプロフィール | studio-rizi',
       ogDescription: '好奇心を、動くものに。折田悠希のプロフィールと開発姿勢。'
     },
     en: {
-      title: 'Yuki Orita — Developer Profile | Studio RIZI',
-      description: 'Official profile of Yuki Orita (Yuki_Orita / oriyu90), an independent developer in Hiroshima who creates practical and interesting software.',
-      ogTitle: 'Yuki Orita — Developer Profile | Studio RIZI',
-      ogDescription: 'Turning curiosity into working software. Meet the developer behind Studio RIZI.'
+      title: 'Yuki Orita (yukiorita) — Developer Profile | studio-rizi',
+      description: 'Official profile of Yuki Orita (yukiorita / Yuki_Orita / oriyu90), developer at studio-rizi in Hiroshima, creating practical and interesting software.',
+      ogTitle: 'Yuki Orita (yukiorita) — Developer Profile | studio-rizi',
+      ogDescription: 'Turning curiosity into working software. Meet Yuki Orita, the developer behind studio-rizi.'
     },
     zh: {
-      title: '折田悠希（Yuki Orita）开发者简介 | Studio RIZI',
-      description: '折田悠希（Yuki Orita / Yuki_Orita / oriyu90）的官方简介。他在日本广岛开发让日常生活更便利、更有趣的软件。',
-      ogTitle: '折田悠希开发者简介 | Studio RIZI',
-      ogDescription: '把好奇心变成真正可用的软件。了解 Studio RIZI 背后的开发者。'
+      title: '折田悠希（Yuki Orita / yukiorita）开发者简介 | studio-rizi',
+      description: 'studio-rizi 开发者折田悠希（Yuki Orita / yukiorita / oriyu90）的官方简介。他在日本广岛开发让日常生活更便利、更有趣的软件。',
+      ogTitle: '折田悠希（yukiorita）开发者简介 | studio-rizi',
+      ogDescription: '把好奇心变成真正可用的软件。了解 studio-rizi 背后的开发者折田悠希。'
     },
     pt: {
-      title: 'Yuki Orita — Perfil do desenvolvedor | Studio RIZI',
-      description: 'Perfil oficial de Yuki Orita (Yuki_Orita / oriyu90), desenvolvedor independente em Hiroshima que cria softwares práticos e interessantes.',
-      ogTitle: 'Yuki Orita — Perfil do desenvolvedor | Studio RIZI',
-      ogDescription: 'Transformando curiosidade em software real. Conheça o desenvolvedor do Studio RIZI.'
+      title: 'Yuki Orita (yukiorita) — Perfil do desenvolvedor | studio-rizi',
+      description: 'Perfil oficial de Yuki Orita (yukiorita / Yuki_Orita / oriyu90), desenvolvedor do studio-rizi em Hiroshima que cria softwares práticos e interessantes.',
+      ogTitle: 'Yuki Orita (yukiorita) — Perfil do desenvolvedor | studio-rizi',
+      ogDescription: 'Transformando curiosidade em software real. Conheça Yuki Orita, desenvolvedor do studio-rizi.'
     }
   },
   news: {
     ja: {
-      title: 'アプリの公開・更新情報 | Studio RIZI',
-      description: 'Studio RIZIと折田悠希（おりたゆうき / Yuki Orita）が開発するアプリの公開・更新情報。MLXBar、Tango pro、WAKARUなどの最新情報を掲載します。',
-      ogTitle: 'アプリの公開・更新情報 | Studio RIZI',
+      title: 'アプリの公開・更新情報 | 折田悠希（yukiorita / studio-rizi）',
+      description: '折田悠希（おりたゆうき / Yuki Orita / yukiorita）が開発するアプリの公開・更新情報。studio-riziのプロダクトを含む、MLXBar、Tango pro、WAKARUなどの最新情報を掲載します。',
+      ogTitle: 'アプリの公開・更新情報 | 折田悠希（yukiorita）',
       ogDescription: '折田悠希が開発するアプリのリリース、アップデート、公式サイトからのお知らせ。'
     },
     en: {
-      title: 'Software Releases and Updates | Studio RIZI',
-      description: 'Releases and updates from Studio RIZI and Yuki Orita, including the latest news about MLXBar, Tango pro, WAKARU, and other software projects.',
-      ogTitle: 'Software Releases and Updates | Studio RIZI',
-      ogDescription: 'Product releases, updates, and announcements from Yuki Orita and Studio RIZI.'
+      title: 'Software Releases and Updates | Yuki Orita (yukiorita)',
+      description: 'Releases and updates from Yuki Orita (yukiorita) and studio-rizi, including the latest news about MLXBar, Tango pro, WAKARU, and other software projects.',
+      ogTitle: 'Software Releases and Updates | Yuki Orita (yukiorita)',
+      ogDescription: 'Product releases, updates, and announcements from Yuki Orita (yukiorita) and studio-rizi.'
     },
     zh: {
-      title: '软件发布与更新 | Studio RIZI',
-      description: 'Studio RIZI 与折田悠希的软件发布和更新信息，包括 MLXBar、Tango pro、WAKARU 等项目的最新动态。',
-      ogTitle: '软件发布与更新 | Studio RIZI',
-      ogDescription: '折田悠希与 Studio RIZI 的产品发布、更新和公告。'
+      title: '软件发布与更新 | 折田悠希（yukiorita）',
+      description: '折田悠希（yukiorita）与 studio-rizi 的软件发布和更新信息，包括 MLXBar、Tango pro、WAKARU 等项目的最新动态。',
+      ogTitle: '软件发布与更新 | 折田悠希（yukiorita）',
+      ogDescription: '折田悠希（yukiorita）与 studio-rizi 的产品发布、更新和公告。'
     },
     pt: {
-      title: 'Lançamentos e atualizações de software | Studio RIZI',
-      description: 'Lançamentos e atualizações do Studio RIZI e de Yuki Orita, incluindo novidades sobre MLXBar, Tango pro, WAKARU e outros projetos.',
-      ogTitle: 'Lançamentos e atualizações | Studio RIZI',
-      ogDescription: 'Lançamentos, atualizações e anúncios de Yuki Orita e do Studio RIZI.'
+      title: 'Lançamentos e atualizações de software | Yuki Orita (yukiorita)',
+      description: 'Lançamentos e atualizações de Yuki Orita (yukiorita) e do studio-rizi, incluindo novidades sobre MLXBar, Tango pro, WAKARU e outros projetos.',
+      ogTitle: 'Lançamentos e atualizações | Yuki Orita (yukiorita)',
+      ogDescription: 'Lançamentos, atualizações e anúncios de Yuki Orita (yukiorita) e do studio-rizi.'
     }
   }
 };
@@ -219,7 +219,7 @@ function projectListSchema(locale) {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     '@id': `${origin}/#projects`,
-    name: 'Studio RIZI Projects',
+    name: '折田悠希（yukiorita）のプロジェクト一覧',
     itemListElement: siteContent.projects.map((project, index) => ({
       '@type': 'ListItem',
       position: index + 1,
@@ -268,6 +268,10 @@ function localizePage(source, page, locale) {
     html = html.replace('"inLanguage": "ja"', `"inLanguage": "${languageTags[locale]}"`);
   }
   if (page === 'news') {
+    html = html.replaceAll(`${origin}/news#collection`, `${origin}${pagePath(page, locale)}#collection`);
+    html = html.replace(`"url": "${origin}/news"`, `"url": "${origin}${pagePath(page, locale)}"`);
+    html = html.replace('"inLanguage": "ja"', `"inLanguage": "${languageTags[locale]}"`);
+    html = html.replace(/"name": "アプリの公開・更新情報 \| 折田悠希（yukiorita \/ studio-rizi）"/, `"name": ${JSON.stringify(seo.title)}`);
     html = replaceGeneratedRegion(html, 'news-directory', newsDirectory(locale));
     const latest = siteContent.news.map(item=>item.date).sort().at(-1);
     html = html.replace(/(<span>LATEST<\/span><b>)[^<]*(<\/b>)/,`$1${latest}$2`);
@@ -356,13 +360,13 @@ for (const locale of locales) {
       '@type': 'Person',
       '@id': `${origin}/#person`,
       name: '折田悠希',
-      alternateName: ['おりたゆうき', 'Yuki Orita', 'Yuki_Orita', 'oriyu90'],
+      alternateName: ['おりたゆうき', 'Yuki Orita', 'yukiorita', 'Yuki_Orita', 'oriyu90'],
       url: `${origin}/`
     },
     sameAs: ['https://github.com/oriyu90/vocello-jp'],
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'JPY' }
   });
-  const projectSeoMarkup = `<!-- project-seo:start -->${projectAlternates}<meta property="og:type" content="website"><meta property="og:locale" content="${ogLocales[locale]}"><meta property="og:site_name" content="Studio RIZI"><meta property="og:title" content="${escapeHtml(seo.title)}"><meta property="og:description" content="${escapeHtml(seo.description)}"><meta property="og:url" content="${canonical}"><script type="application/ld+json">${schema}</script><!-- project-seo:end -->`;
+  const projectSeoMarkup = `<!-- project-seo:start -->${projectAlternates}<meta property="og:type" content="website"><meta property="og:locale" content="${ogLocales[locale]}"><meta property="og:site_name" content="yukiorita — 折田悠希"><meta property="og:title" content="${escapeHtml(seo.title)}"><meta property="og:description" content="${escapeHtml(seo.description)}"><meta property="og:url" content="${canonical}"><script type="application/ld+json">${schema}</script><!-- project-seo:end -->`;
   html = html.replace(/(<link rel="canonical" href="[^"]+">)/, `$1${projectSeoMarkup}`);
   await writeFile(file, html);
 }
@@ -386,6 +390,73 @@ function lastModified(relative) {
     return today;
   }
 }
+
+
+// Project pages synced from other repositories sometimes lack author metadata,
+// structured data, or social cards. Fill those gaps here so every hosted project
+// page is attributable to 折田悠希 (yukiorita) and shareable, without hand-editing
+// synced files. Redirect stubs and noindex app shells are left alone.
+async function ensureProjectSeo(directory, prefix = '') {
+  const { readdir } = await import('node:fs/promises');
+  for (const entry of await readdir(directory, { withFileTypes: true })) {
+    const relative = path.join(prefix, entry.name).replaceAll(path.sep, '/');
+    if (entry.isDirectory()) {
+      if (relative !== 'projects/tango-pro/web') {
+        await ensureProjectSeo(path.join(directory, entry.name), relative);
+      }
+      continue;
+    }
+    if (!entry.name.endsWith('.html')) continue;
+    if (['projects/flash-thought/index.html', 'projects/inmu-translator/web/index.html'].includes(relative)) continue;
+    const file = path.join(directory, entry.name);
+    let html = await readFile(file, 'utf8');
+    if (!html.includes('</head>')) continue;
+    const title = html.match(/<title[^>]*>([\s\S]*?)<\/title>/)?.[1]?.trim() || '';
+    const description = html.match(/<meta name="description" content="([^"]*)">/)?.[1] || '';
+    const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1] || '';
+    const additions = [];
+    if (!html.includes('name="author"')) {
+      additions.push('<meta name="author" content="折田悠希 (おりたゆうき / yukiorita)">');
+    }
+    if (!html.includes('property="og:site_name"')) {
+      additions.push('<meta property="og:site_name" content="yukiorita — 折田悠希">');
+    }
+    if (!html.includes('property="og:image"')) {
+      additions.push(`<meta property="og:image" content="${origin}/assets/og-v2.png">`);
+      if (!html.includes('name="twitter:card"')) {
+        additions.push('<meta name="twitter:card" content="summary_large_image">');
+        if (title) additions.push(`<meta name="twitter:title" content="${escapeHtml(title)}">`);
+        if (description) additions.push(`<meta name="twitter:description" content="${escapeHtml(description)}">`);
+        additions.push(`<meta name="twitter:image" content="${origin}/assets/og-v2.png">`);
+      }
+    }
+    if (!html.includes('application/ld+json') && canonical && title) {
+      const schema = JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        '@id': `${canonical}#webpage`,
+        url: canonical,
+        name: title,
+        description,
+        isPartOf: { '@type': 'WebSite', '@id': `${origin}/#website`, name: 'yukiorita — 折田悠希', url: `${origin}/` },
+        author: {
+          '@type': 'Person',
+          '@id': `${origin}/#person`,
+          name: '折田悠希',
+          alternateName: ['おりたゆうき', 'Yuki Orita', 'yukiorita', 'Yuki_Orita', 'oriyu90'],
+          url: `${origin}/profile`,
+          worksFor: { '@type': 'Organization', name: 'studio-rizi', url: 'https://studio-rizi.pages.dev/' }
+        }
+      });
+      additions.push(`<script type="application/ld+json">${schema}</script>`);
+    }
+    if (additions.length) {
+      html = html.replace('</head>', `${additions.join('')}</head>`);
+      await writeFile(file, html);
+    }
+  }
+}
+await ensureProjectSeo(path.join(publicRoot, 'projects'), 'projects');
 
 // Search Console rejects date-only datePublished/dateModified values, so normalize
 // them to ISO 8601 with a time and timezone (also covers pages synced from other repos).
@@ -444,6 +515,8 @@ for (const relativeProject of projectIndexes) {
   const urlPath = canonicalPathForFile(relative);
   // These paths 301-redirect to studio-rizi, so they do not belong in this sitemap.
   if (urlPath === '/projects/tango-pro/' || urlPath === '/projects/tango-pro/web/') continue;
+  // Meta-refresh redirect stub and noindex web app do not belong in the sitemap.
+  if (urlPath === '/projects/flash-thought/' || urlPath === '/projects/inmu-translator/web/') continue;
   const parts = urlPath.split('/').filter(Boolean);
   const slug = parts[1];
   const hasLocale = locales.includes(parts[2]);
