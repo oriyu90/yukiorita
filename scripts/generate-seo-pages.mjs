@@ -378,12 +378,36 @@ function canonicalPathForFile(relative) {
 function lastModified(relative) {
   try {
     execFileSync('git', ['diff', '--quiet', '--', `website/${relative}`], { cwd: root });
-    const value = execFileSync('git', ['log', '-1', '--format=%cs', '--', `website/${relative}`], { cwd: root, encoding: 'utf8' }).trim();
+    const value = execFileSync('git', ['log', '-1', '--format=%cd', '--date=format-local:%Y-%m-%d', '--', `website/${relative}`], {
+      cwd: root, encoding: 'utf8', env: { ...process.env, TZ: 'Asia/Tokyo' }
+    }).trim();
     return value || today;
   } catch {
     return today;
   }
 }
+
+// Search Console rejects date-only datePublished/dateModified values, so normalize
+// them to ISO 8601 with a time and timezone (also covers pages synced from other repos).
+async function normalizeStructuredDataDates(directory, prefix = '') {
+  const { readdir } = await import('node:fs/promises');
+  for (const entry of await readdir(directory, { withFileTypes: true })) {
+    const relative = path.join(prefix, entry.name).replaceAll(path.sep, '/');
+    if (entry.isDirectory()) {
+      if (relative !== 'projects/tango-pro/web') {
+        await normalizeStructuredDataDates(path.join(directory, entry.name), relative);
+      }
+    } else if (entry.name.endsWith('.html')) {
+      const file = path.join(directory, entry.name);
+      const html = await readFile(file, 'utf8');
+      const normalized = html
+        .replace(/("(?:dateModified|datePublished)"\s*:\s*")(\d{4}-\d{2}-\d{2})(")/g, '$1$2T12:00:00+09:00$3')
+        .replace(/(<meta property="article:(?:published|modified)_time" content=")(\d{4}-\d{2}-\d{2})(")/g, '$1$2T12:00:00+09:00$3');
+      if (normalized !== html) await writeFile(file, normalized);
+    }
+  }
+}
+await normalizeStructuredDataDates(publicRoot);
 
 const sitemapEntries = [];
 for (const page of ['home', 'news', 'profile']) {
@@ -418,6 +442,8 @@ const projectGroupKeys = new Map();
 for (const relativeProject of projectIndexes) {
   const relative = `projects/${relativeProject.replaceAll(path.sep, '/')}`;
   const urlPath = canonicalPathForFile(relative);
+  // These paths 301-redirect to studio-rizi, so they do not belong in this sitemap.
+  if (urlPath === '/projects/tango-pro/' || urlPath === '/projects/tango-pro/web/') continue;
   const parts = urlPath.split('/').filter(Boolean);
   const slug = parts[1];
   const hasLocale = locales.includes(parts[2]);

@@ -73,6 +73,13 @@ for (const file of await walk(publicRoot)) {
   }
 
   if (path.extname(file).toLowerCase() !== '.html') continue;
+  // Search Console rejects date-only datePublished/dateModified values.
+  for (const match of content.matchAll(/"(dateModified|datePublished)"\s*:\s*"(\d{4}-\d{2}-\d{2})"/g)) {
+    failures.push(`${relative}: ${match[1]} must include a time and timezone: ${match[2]}`);
+  }
+  for (const match of content.matchAll(/<meta property="article:(published|modified)_time" content="(\d{4}-\d{2}-\d{2})">/g)) {
+    failures.push(`${relative}: article:${match[1]}_time must include a time and timezone: ${match[2]}`);
+  }
   const baseHref = content.match(/<base\s+href=(["'])(.*?)\1/i)?.[2];
   const attributes = content.matchAll(/\b(?:href|src|action)=(["'])(.*?)\1/g);
   for (const match of attributes) {
@@ -183,6 +190,9 @@ for (const { canonical } of localizedPages) {
   if (!sitemapUrls.includes(canonical)) failures.push(`sitemap.xml: localized URL is missing: ${canonical}`);
 }
 if (!sitemap.includes('xmlns:xhtml="http://www.w3.org/1999/xhtml"')) failures.push('sitemap.xml: xhtml namespace is missing');
+for (const redirected of [`${origin}/projects/tango-pro/`, `${origin}/projects/tango-pro/web/`]) {
+  if (sitemapUrls.includes(redirected)) failures.push(`sitemap.xml: redirected URL must not be listed: ${redirected}`);
+}
 
 const notFound = await readFile(path.join(publicRoot, '404.html'), 'utf8');
 if (!notFound.includes('name="robots" content="noindex,follow"')) failures.push('404.html must be noindex,follow');
