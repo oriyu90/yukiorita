@@ -230,6 +230,69 @@ function projectListSchema(locale) {
   }, null, 2);
 }
 
+const contactCopy = {
+  "ja": [
+    "お問い合わせ",
+    "仕事のご相談、共同開発、プロジェクトについてのご連絡はこちらから。",
+    "お名前",
+    "メールアドレス",
+    "お問い合わせ種別",
+    "プロジェクトについて",
+    "仕事のご相談",
+    "共同開発",
+    "その他",
+    "お問い合わせ内容",
+    "送信する",
+    "入力内容は問い合わせへの対応に使用します。迷惑送信対策のためIPのハッシュと日ごとの送信回数を一時保存します。"
+  ],
+  "en": [
+    "Contact",
+    "Get in touch about my projects, work or collaboration.",
+    "Name",
+    "Email address",
+    "Subject",
+    "Project",
+    "Work inquiry",
+    "Collaboration",
+    "Other",
+    "Message",
+    "Send",
+    "Your information is used to respond to your inquiry. A daily IP hash and submission count are temporarily stored to prevent abuse."
+  ],
+  "zh": [
+    "联系我们",
+    "欢迎就项目、工作或合作与我联系。",
+    "姓名",
+    "电子邮箱",
+    "咨询类别",
+    "项目",
+    "工作咨询",
+    "合作开发",
+    "其他",
+    "留言内容",
+    "发送",
+    "您的信息用于回复咨询。为防止滥用，会暂时保存IP哈希和每天的发送次数。"
+  ],
+  "pt": [
+    "Contato",
+    "Entre em contato sobre projetos, trabalho ou colaboração.",
+    "Nome",
+    "E-mail",
+    "Assunto",
+    "Projeto",
+    "Trabalho",
+    "Colaboração",
+    "Outro",
+    "Mensagem",
+    "Enviar",
+    "Os dados são usados para responder à consulta. Um hash diário do IP e a contagem de envios são armazenados temporariamente para evitar abuso."
+  ]
+};
+function contactForm(locale) {
+  const [title,lead,name,email,category,p,w,c,o,message,send,privacy]=contactCopy[locale].map(escapeHtml);
+  return `<section class="contact-section section-pad" id="contact" aria-labelledby="contact-title"><div class="contact-layout"><div class="contact-heading"><p class="eyebrow"><span></span>CONTACT</p><h2 id="contact-title">${title}</h2><p>${lead}</p></div><form class="contact-form" id="contact-form"><div class="contact-hp" aria-hidden="true"><label>Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div><div class="contact-fields"><label>${name}<input name="name" autocomplete="name" maxlength="100" required></label><label>${email}<input name="email" type="email" autocomplete="email" maxlength="254" required></label></div><label>${category}<select name="category" required><option value="project">${p}</option><option value="business">${w}</option><option value="collaboration">${c}</option><option value="other">${o}</option></select></label><label>${message}<textarea name="message" rows="6" maxlength="5000" required></textarea></label><p class="contact-privacy">${privacy}</p><div id="contact-turnstile"></div><button type="submit" class="button button-yellow" disabled>${send}</button><p id="contact-status" role="status" aria-live="polite"></p></form></div></section>`;
+}
+
 function localizePage(source, page, locale) {
   const seo = pageSeo[page][locale];
   let html = source.replace(/<html\b[^>]*>/, `<html lang="${htmlLanguages[locale]}" data-site-language="${locale}">`);
@@ -260,6 +323,7 @@ function localizePage(source, page, locale) {
   html = html.replace(/<base href="[^"]+">/, '<base href="/">');
   html = replaceGeneratedRegion(html, 'language-switcher', languageSwitcher(page, locale));
   if (page === 'home') {
+    html = replaceGeneratedRegion(html, 'contact-form', contactForm(locale));
     const viewCopy = {ja:'リスト表示に切り替える',en:'Switch to list view',zh:'切换为列表视图',pt:'Mudar para lista'}[locale];
     html = html.replaceAll('リスト表示に切り替える',viewCopy);
     html = replaceGeneratedRegion(html, 'project-directory', projectDirectory(locale));
