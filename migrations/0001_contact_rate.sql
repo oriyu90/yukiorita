@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS contact_rate (
+  day TEXT NOT NULL,
+  ip_hash TEXT NOT NULL,
+  attempts INTEGER NOT NULL CHECK(attempts BETWEEN 1 AND 10),
+  PRIMARY KEY(day, ip_hash)
+) WITHOUT ROWID;
