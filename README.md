@@ -49,3 +49,12 @@ Author: Yuki_Orita
 ## 料理wiki（2026-10-12）
 
 「折田悠希の料理サイト」は `/projects/orita-kitchen/` で公開。トップの記事一覧と冷やうどん記事を4言語で提供します。編集元は専用プライベート `oriyu90/orita-kitchen`。専用ソースから生成物を同期し、中央には編集用JSON・生成器を重複して置きません。詳細は `projects/orita-kitchen/README.md` とルートの `orita-kitchen.md` を参照してください。
+
+## お問い合わせ
+
+ホームの4言語共通フォームは Pages Functions の `/api/contact` に送信します。Cloudflare Turnstile をサーバーで検証し、JSTの日付とIPのHMACをキーに D1 で同一IPの受付を1日10回まで制限します。問い合わせ本文は D1 に保存せず、署名付きの Google Apps Script リレーから運営窓口へ配信します。送信失敗を成功として扱いません。
+
+- D1: `migrations/0001_contact_rate.sql` を適用し、`CONTACT_DB` にバインド。プレビューと本番は別DBを用いる。
+- Pages の環境変数: `TURNSTILE_SITEKEY`、暗号化シークレット `TURNSTILE_SECRET`、`CONTACT_IP_SECRET`、`CONTACT_RELAY_URL`、`CONTACT_RELAY_SECRET`。値をGitに保存しない。
+- Apps Script: `mail-relay/Code.gs` を配置し、同じ `CONTACT_RELAY_SECRET` をスクリプトプロパティへ保存。MailApp の送信権限を持つ運営アカウントでウェブアプリとしてデプロイする。
+- `node --test scripts/contact.test.mjs` で同時受付・日付切替・不正入力・メール送信失敗を検証する。`npm test` は4言語と既存サイトも含む。
