@@ -108,6 +108,13 @@
       "hosted": true
     },
     {
+      "slug": "mlx-vlm-m3-ultra",
+      "name": "MLX-VLM-M3 Ultra V3",
+      "repository": "https://github.com/oriyu90/mlx-vlm-M3-Ultra",
+      "url": "https://yukiorita.pages.dev/projects/mlx-vlm-m3-ultra/",
+      "hosted": true
+    },
+    {
       "slug": "ocode-mlx-bar",
       "name": "OCode mlx-bar",
       "repository": "https://github.com/oriyu90/OCode-mlx-bar",
